@@ -13,7 +13,7 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
 3. Go to **Settings → Import local mod** and choose the downloaded zip.
 4. Start the game **modded**.
 
-**Updating?** Remove the old Map Menu first, then import the new zip.
+**Updating?** Remove the old Map Menu first, then import the new zip. Everyone in the lobby should have the same version.
 
 **Joining late?** Also install **LateJoinPlus** (by RicketyWrecked) from the Online tab. With it, every room loads properly when you join mid-game.
 
@@ -41,6 +41,14 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
   - Torture extras: **FLASHBANG** (25 stun grenades all round them) and **ORBITAL STRIKE** (one grenade splits into 81 that land in a huge target pattern and all blow at once).
   - Monsters: spawn any monster; Kill, Heal, Stun, TRAUMA, PINBALL, SEND TO HELL; Kill All / Stun All. Spawned monsters stay put and work in the shop.
   - PINBALL: they bounce off every wall like a rubber duck; each hit explodes for 10 damage, until they die.
+- **Tortures** (Shift + right click a player, or the Torture page), sorted by colour:
+  - **Blue (nobody dies):** Paper Cuts (down to 1 health), Heart Attack, Banana Peel, Send to Hell, Roomba, Stuck in the Ceiling, Pinned (trapped under a duck bucket against a wall), Pet Rock (a heavy block on a rope that slows them down).
+  - **Orange:** Trauma, Home Run, Countdown, Gamble, Ban Hammer, Flashbang, Staff Circle, Phantom Blaster Circle, Shopping Spree.
+  - **Red:** Pinball, Barrage, TNT Barrel, Implode, Orbital Strike, Laser Strike, Item Tornado, Piñata, Airstrike, Chain Reaction.
+  - **Roomba**, **Stuck in the Ceiling** and **Pet Rock** let you pick how long they last (5 s to 10 min).
+- **Dummies**: spawn practice dummies and try every torture on them.
+- **Share Admin**: give a friend the menu in your lobby (they need the same Map Menu version).
+- **Leaderboard** (L): tortures given, times tortured, deaths and revives for everyone in the lobby.
 - **Third Person** on/off.
 - **GRAB ME = DEATH** on/off: when on, anyone who picks you up gets launched into a wall and blows up.
 - **Bring Players**: pick players and they stack frozen at your crosshair; press E to place them one at a time.
