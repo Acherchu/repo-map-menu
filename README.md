@@ -42,14 +42,18 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
   - Monsters: spawn any monster; Kill, Heal, Stun, TRAUMA, PINBALL, SEND TO HELL; Kill All / Stun All. Spawned monsters stay put and work in the shop.
   - PINBALL: they bounce off every wall like a rubber duck; each hit explodes for 10 damage, until they die.
 - **Tortures** (Shift + right click a player, or the Torture page), sorted by colour:
-  - **Blue (nobody dies):** Paper Cuts (down to 1 health), Heart Attack, Banana Peel, Send to Hell, Roomba, Stuck in the Ceiling, Pinned (trapped under a duck bucket against a wall), Pet Rock (a heavy block on a rope that slows them down).
-  - **Orange:** Trauma, Home Run, Countdown, Gamble, Ban Hammer, Flashbang, Staff Circle, Phantom Blaster Circle, Shopping Spree.
-  - **Red:** Pinball, Barrage, TNT Barrel, Implode, Orbital Strike, Laser Strike, Item Tornado, Piñata, Airstrike, Chain Reaction.
-  - **Roomba**, **Stuck in the Ceiling** and **Pet Rock** let you pick how long they last (5 s to 10 min).
+  - **Blue (chill):** Paper Cuts (down to 1 health), Heart Attack, Banana Peel, Send to Hell, Roomba, Stuck in the Ceiling, Pinned (trapped under a duck bucket against a wall), Pet Rock (a heavy block on a rope that slows them down), Trampoline, Merry-Go-Round, Blink, Figure Eight, Shaken Not Stirred.
+  - **Orange:** Trauma, Home Run, Countdown, Gamble, Ban Hammer, Flashbang, Staff Circle, Phantom Blaster Circle, Shopping Spree, Halo, Bomb Hula Hoop, Grenade Juggle, Spiral Staircase, Atom, Disco Ball, Bomb Snake, Spinning Top.
+  - **Red:** Pinball, Barrage, TNT Barrel, Implode, Orbital Strike, Laser Strike, Item Tornado, Piñata, Airstrike, Chain Reaction, Bomb Cube, Tornado of Doom, Pyramid Scheme, Carpet Bomb, Cage Match, Heartbreaker, Smile!, Sine Wave, Bullseye, Bomb Saturn.
+  - **Pink (APOCALYPSE tier):** Apocalypse (bomb sword, carried to the middle of the map, a summoning circle of bombs and laser staffs), DNA Helix, Supernova, Fireworks Finale, Doomsday Clock, Bomb Ferris Wheel, Laser Disco, Laser Cage, Bomb Dragon, Hyperspace, Stonehenge, Blender, Armageddon Rain, Firing Squad, The Big One.
+  - **UNFINISHED** tab: new tortures still being worked on.
+  - **Roomba**, **Stuck in the Ceiling**, **Pinned** and **Pet Rock** let you pick how long they last (1 s to 10 min).
+  - **BLESS** tab (players): **Laser Shield**: 4 of Dumgolf's laser Staffs orbit them and laser any monster that comes close, until you turn it off.
 - **Dummies**: spawn practice dummies and try every torture on them.
 - **Share Admin**: give a friend the menu in your lobby (they need the same Map Menu version).
 - **Leaderboard** (L): tortures given, times tortured, deaths and revives for everyone in the lobby.
 - **Third Person** on/off.
+- **ESP** on/off (Settings): see every player (box + name + distance) and item (valuables show their $ value) through walls, on your screen only.
 - **GRAB ME = DEATH** on/off: when on, anyone who picks you up gets launched into a wall and blows up.
 - **Bring Players**: pick players and they stack frozen at your crosshair; press E to place them one at a time.
 - **NUKE**: warning, red flashes, then 200 grenades with random fuses across the map. Survive the blasts and you live.
