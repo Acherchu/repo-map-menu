@@ -30,6 +30,7 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
 | **Delete** | Despawn the item you're looking at |
 | **M** | Players panel (host): every player's head and name, with **DELETE** (they vanish into spectating, and stay gone across levels) and **ADD** (back in, next to you) |
 | **Shift + Right click** | On a player: open a menu for just that player (left click still picks people up) |
+| **L** | Leaderboard |
 | **F9 / F10** | When someone joins late: **KEEP** or **DELETE** them (popup bottom left, after they've loaded in) |
 
 ## Admin menu (host only)
@@ -49,7 +50,8 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
   - **UNFINISHED** tab: tortures still being worked on, now including **THE 10,000**: 10,000 different kills made of real game items (guns shoot, grenades blow, cameras flash, scales say LOSER...), each with its own (much funnier) joke. At the end something actually kills them - a piano drops, a rubber duck quacks them to death, a shopping cart runs them over - or sometimes they just live and get a participation trophy. Filter by colour or kind, search by word or #number, star your favourites, or hit **RANDOM**.
   - **Roomba**, **Stuck in the Ceiling**, **Pinned** and **Pet Rock** let you pick how long they last (1 s to 10 min).
 - **Share Admin**: give a friend the menu in your lobby (they need the same Map Menu version).
-- **Leaderboard** (L): tortures given, times tortured, deaths and revives for everyone in the lobby.
+- **Leaderboard** (L): kills, times tortured and deaths of everyone who has ever played in your lobbies, with a search box. Ramming someone with a Scout, shooting them or torturing them to death gets you the kill. It saves by itself.
+- **MORNING MEETING** (Abilities): everyone lifts off one at a time, floats through the walls to the middle of the map and hangs there in a slowly spinning circle. Press again to end it.
 - **Third Person** on/off.
 - **ESP** on/off (Abilities): see every player (box + name + distance) and item (valuables show their $ value) through walls, on your screen only.
 - **GRAB ME = DEATH** on/off: when on, anyone who picks you up gets launched into a wall and blows up.
