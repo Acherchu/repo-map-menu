@@ -34,10 +34,10 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
 
 ## Admin menu (host only)
 
-- **Go to a Map**: send the lobby to any shop, game map, or the King of the Losers arena. In the lobby (before Start), pick one to make the run **start** there.
-- **Items**: search and spawn any item, Spawn Scout, Spawn Gun, Despawn All Items.
+- **Go to a Map**: send the lobby to any shop, game map, or the King of the Losers arena. During a run it asks **Do you want to reload?** first: YES brings everyone to a random shop, NO lets you pick. In the lobby (before Start), pick one to make the run **start** there.
+- **Items**: search and spawn any item, Spawn Scout, Spawn Guard Guns (Human Gun, Tranq Gun, Shotgun, Boltzap), Despawn All Items.
 - **Players / Monsters**:
-  - Players: Kill, Revive, Heal, Blind, TRAUMA, PINBALL, SEND TO HELL, Kill Everyone, Blind Everyone.
+  - Players: Kill, Revive, Heal, TRAUMA, PINBALL, SEND TO HELL, Kill Everyone, Heal Everyone, Nuke All, Bring Players.
   - Torture extras: **FLASHBANG** (25 stun grenades all round them) and **ORBITAL STRIKE** (one grenade splits into 81 that land in a huge target pattern and all blow at once).
   - Monsters: spawn any monster; Kill, Heal, Stun, TRAUMA, PINBALL, SEND TO HELL; Kill All / Stun All. Spawned monsters stay put and work in the shop.
   - PINBALL: they bounce off every wall like a rubber duck; each hit explodes for 10 damage, until they die.
@@ -48,15 +48,13 @@ An admin menu mod for **R.E.P.O.** (BepInEx plugin).
   - **Pink (APOCALYPSE tier):** Apocalypse (bomb sword, carried to the middle of the map, a summoning circle of bombs and laser staffs), DNA Helix, Fireworks Finale, Doomsday Clock, Bomb Ferris Wheel, Laser Disco, Laser Cage, Bomb Dragon, Hyperspace, Stonehenge, Blender, Armageddon Rain, Firing Squad, The Big One.
   - **UNFINISHED** tab: tortures still being worked on, now including **THE 10,000**: 10,000 different kills made of real game items (guns shoot, grenades blow, cameras flash, scales say LOSER...), each with its own (much funnier) joke. At the end something actually kills them - a piano drops, a rubber duck quacks them to death, a shopping cart runs them over - or sometimes they just live and get a participation trophy. Filter by colour or kind, search by word or #number, star your favourites, or hit **RANDOM**.
   - **Roomba**, **Stuck in the Ceiling**, **Pinned** and **Pet Rock** let you pick how long they last (1 s to 10 min).
-  - **BLESS** tab (players): **Laser Shield**: 4 of Dumgolf's laser Staffs orbit them and laser any monster that comes close, until you turn it off.
-- **Dummies**: spawn practice dummies and try every torture on them.
 - **Share Admin**: give a friend the menu in your lobby (they need the same Map Menu version).
 - **Leaderboard** (L): tortures given, times tortured, deaths and revives for everyone in the lobby.
 - **Third Person** on/off.
-- **ESP** on/off (Settings): see every player (box + name + distance) and item (valuables show their $ value) through walls, on your screen only.
+- **ESP** on/off (Abilities): see every player (box + name + distance) and item (valuables show their $ value) through walls, on your screen only.
 - **GRAB ME = DEATH** on/off: when on, anyone who picks you up gets launched into a wall and blows up.
-- **Bring Players**: pick players and they stack frozen at your crosshair; press E to place them one at a time.
-- **NUKE**: warning, red flashes, then 200 grenades with random fuses across the map. Survive the blasts and you live.
+- **Bring Players** (Players page): pick players and they stack frozen at your crosshair; press E to place them one at a time.
+- **NUKE ALL** (Players page): warning, red flashes, then 200 grenades with random fuses across the map. Survive the blasts and you live.
 
 Also included: super guns (5x bullets, 20,000 damage, no cooldown), only the host can make the truck leave, inventory works in the shop, lobbies hold up to 20 players, flushing a toilet makes it explode 2.5 s later, dead players' heads under a shop extraction point revive instantly, and (with GRAB ME = DEATH on) anyone who grabs the host gets launched into a wall and blows up.
 The GAMBLE's 1 minute of maxed stats and the upgrade page's **-1** set stats to the exact right number for everyone, straight away.
